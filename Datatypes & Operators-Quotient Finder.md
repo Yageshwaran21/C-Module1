@@ -1,20 +1,22 @@
-## Datatypes & Operators-Quotient Finder in C
+# Datatypes-Read and Print a String in Python
 
-## Aim
-To write a C program to find the **quotient** of two integer numbers.
+## 🎯 Aim
+To write a Python program to read a string from the user and then print it.
 
-## Algorithm
-1. Declare variables `a`, `b`, and `quotient`.
-2. Read two integers `a` and `b` from the user.
-3. Calculate the quotient by dividing `a` by `b` and store the result in the variable `quotient`.
-4. Print the values of `a`, `b`, and `quotient` using the `printf` function.
-5. Return 0 to indicate successful execution.
+## 🧠 Algorithm
+1. Assign a variable named `men_stepped_on_the_moon`.
+2. Use `input()` to read a string from the user and store it in the variable.
+3. Print the value stored in the variable.
 
-## Program
-Add code here
-
+## 🧾 Program
+```
+men_stepped_on_the_moon=input()
+print(men_stepped_on_the_moon)
+```
 ## Output
+
+<img width="840" height="234" alt="image" src="https://github.com/user-attachments/assets/f17d06bb-a908-4087-be7d-635ab7bc23d8" />
 
 ## Result
 
-    
+Thus,the Python program to read a string from the user and then print it is created successfully.
