@@ -1,23 +1,23 @@
-## Conditional Statements: Positive Number Checker
-## Aim
-To write a C program that reads a value A from the user and checks whether it is a positive number or not.
+# Datatypes-Character Literal in Python
 
-## Algorithm
-Declare a variable to store the input value A.
+## 🎯 Aim
+To write a Python program that prints the characters `'T'` and `'a'` using character literals.
 
-Use the scanf function to read the value of A from the user.
+## 🧠 Algorithm
+1. Print the character `'T'`.
+2. Print the character `'a'`.
 
-Check if the value of A is greater than zero.
-
-If A is greater than zero, print a message indicating that it's a positive number.
-
-Otherwise, print a message indicating that it's not a positive number.
-
-End the program.
-
-## Program
-Add Code Here
-
+## 🧾 Program
+```
+char1='T'
+char2='a'
+print(char1)
+print(char2)
+```
 ## Output
 
+<img width="951" height="250" alt="image" src="https://github.com/user-attachments/assets/208f932e-2eff-43fe-a7c3-0815750f759e" />
+
 ## Result
+
+Therefore to write a Python program that prints the characters 'T' and 'a' using character literals is compiled and the output is verified successfully.
