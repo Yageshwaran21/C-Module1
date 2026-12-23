@@ -1,17 +1,35 @@
-# Data types & Operators:Engineering Admission Marks Calculator
+# 🧮 Datatypes-Complex Number Creation in Python
 
-## Aim
-To write a C program to calculate the **total**, **average**, and **percentage** of three subject marks for engineering admission.
+## 🎯 Aim
+To write a Python program that reads two integers, creates a complex number using them, and then prints the complex number along with its real and imaginary parts.
 
-## Algorithm
-1. Declare variables `a`, `b`, `c`, `total`, `average_marks`, and `percentage`.
-2. Read marks `a`, `b`, and `c` from the user.
-3. Calculate `total` as the sum of `a`, `b`, and `c`.
-4. Compute `average_marks` as `total / 3`, and assign it to `percentage` (assuming incorrect assignment).
+## 🧠 Algorithm
+1. Read an integer input from the user and assign it to the variable `a` (real part).
+2. Read another integer input from the user and assign it to the variable `b` (imaginary part).
+3. Create a complex number `x` using the `complex(a, b)` function.
+4. Print the complex number `x`.
+5. Print the real part of `x` using `x.real`.
+6. Print the imaginary part of `x` using `x.imag`.
 
-## Program
-Add code here
+## 💻 Program
+```
+a=int(input()) 
+
+b=int(input()) 
+
+x=complex(a,b) 
+
+print(x) 
+
+print(x.real) 
+
+print(x.imag)
+```
 
 ## Output
 
+<img width="887" height="224" alt="image" src="https://github.com/user-attachments/assets/6c0631fa-25cc-4283-aabc-2a945d464802" />
+
 ## Result
+
+Thus the prgram has been successfully executed.
