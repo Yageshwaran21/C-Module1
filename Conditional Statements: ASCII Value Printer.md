@@ -1,20 +1,35 @@
-# Conditional Statements: ASCII Value Printer in C
 
-## Aim
-To write a C program that prints the ASCII value of the characters 'a', 'z', 'A', or 'Z' using a switch statement. If any other character is entered, the program prompts the user to enter a valid alphabet.
+# Ex 1:Datatypes-Boolean Expression Evaluation in Python
 
-## Algorithm
-1.Declare a variable ch of type char.
+## 🎯 Aim
+To write a Python program that evaluates and prints the results of boolean and arithmetic expressions involving `True` and `False`.
 
-2.Read a character from the user.
+## 🧠 Algorithm
+1. Set variable `a` to the result of the expression `0 == True`.
+2. Set variable `b` to the result of the expression `False == False`.
+3. Set variable `c` to the result of the expression `True + True`.
+4. Set variable `d` to the result of the expression `False + 9`.
+5. Print the value of `a` with the label "a is".
+6. Print the value of `b` with the label "b is".
+7. Print the value of `c` with the label "c:".
+8. Print the value of `d` with the label "d:".
 
-3. Use a switch statement to check if ch is 'a', 'A', 'z', or 'Z'.
-
-4. If ch matches any of these cases, print its ASCII value using the printf function with %d format specifier.
-
-## Program
-Add code here
+## 💻 Program
+```
+a=(0==True)
+b=(False==False)
+c=True+True
+d=False+9
+print(f"a is {a}")
+print(f"b is {b}")
+print(f"c: {c}")
+print(f"d: {d}")
+```
 
 ## Output
 
+<img width="1112" height="283" alt="image" src="https://github.com/user-attachments/assets/1d1af010-9b2e-4bef-9ac8-9903c160e6cf" />
+
 ## Result
+
+Thus, to write a python program that evaluates and prints the results of boolean and arithmetic expressions involving True and False is compiled and the output is verified successfully.
